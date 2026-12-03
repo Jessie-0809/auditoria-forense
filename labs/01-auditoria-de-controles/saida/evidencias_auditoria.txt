@@ -1,0 +1,6 @@
+]633;E;echo "Auditoria FIN-SRV01 - $(date -u '+%Y-%m-%d %H:%M UTC') - auditor: $(whoami)";d700d8d5-c555-407f-b612-45ff09c95b5e]633;CAuditoria FIN-SRV01 - 2026-12-03 02:51 UTC - auditor: vscode
+root:x:0:0:root:/root:/bin/bash
+suporte:x:0:0:Conta de suporte:/root:/bin/bash
+suporte::20000:0:99999:7:::
+saida/servidor/financeiro/pagamentos.csv
+estagiario2024:x:1003:1003:Estagiario (desligado em 2024):/home/estagiario2024:/bin/bash
